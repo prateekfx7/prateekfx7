@@ -1,68 +1,55 @@
-# Hey there 🔥
+<!-- ═══════════════════════════════════════════════════════════════
+     prateekfx7 — Animated SVG Profile README
+     Cards rendered by render_cards.py · refreshed daily via Actions
+     ═══════════════════════════════════════════════════════════════ -->
 
-I'm **Prateek**—full-stack builder at the intersection of **AI automation**, **SaaS development**, and **content strategy**.
+<!-- Hero Card -->
+<p align="center">
+  <img src="cards/hero.svg" width="840" alt="Prateek Maurya — Frontend Developer · Video Editor · Motion Designer" />
+</p>
 
-**SIH 2025 Finalist** | **Google Arcade Champion** | **15+ Hackathon Finalist**
+<!-- Skill Tiles (3-up row) -->
+<p align="center">
+  <img src="cards/tiles.svg" width="840" alt="Skills: Frontend, Design, Tools" />
+</p>
 
----
+<!-- Contribution Stats -->
+<p align="center">
+  <img src="cards/stats.svg" width="840" alt="Contribution statistics" />
+</p>
 
-## What I Do
+<!-- Featured Repos -->
+<p align="center">
+  <a href="https://github.com/prateekfx7/portflio-prateekfx">
+    <img src="cards/repo-portflio-prateekfx.svg" width="410" alt="portflio-prateekfx" />
+  </a>
+  <a href="https://github.com/prateekfx7/calculator-prateekfx">
+    <img src="cards/repo-calculator-prateekfx.svg" width="410" alt="calculator-prateekfx" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/prateekfx7/weather-app">
+    <img src="cards/repo-weather-app.svg" width="410" alt="weather-app" />
+  </a>
+  <a href="https://github.com/prateekfx7/To-do-list-">
+    <img src="cards/repo-to-do-list-.svg" width="410" alt="To-do-list-" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/prateekfx7/Passwordgenerator">
+    <img src="cards/repo-passwordgenerator.svg" width="410" alt="Passwordgenerator" />
+  </a>
+</p>
 
-I build digital products *across the full stack*. From idea to code to design to growth—I handle it all.
+<!-- Contribution Graph -->
+<p align="center">
+  <img src="cards/graph.svg" width="840" alt="Contribution graph" />
+</p>
 
-**Frontend** → React, TypeScript, Tailwind  
-**Backend** → Node.js, Python  
-**Design** → Figma, Webflow, AI-powered UI  
-**Automation** → Claude API, Make.com, Zapier, n8n  
-**Growth** → Content strategy, LinkedIn, community building
-
-**Specialties:**
-- Full-stack SaaS development
-- Website & mobile app redesigns (conversion-focused)
-- AI automation workflows & tools
-- Content strategy for technical audiences
-
----
-
-## Right Now
-
-🚀 Shipping website redesigns that convert  
-🤖 Building AI automation tools  
-✍️ Creating content that moves the needle  
-🏆 Competing in hackathons (SIH 2025, Google Arcade)
-
-## Tech Stack
-
-### Languages & Frameworks
-- **React** | **TypeScript** | **Node.js** | **Python**
-- **Tailwind CSS** | **Next.js** | **Express**
-
-### Design & Prototyping
-- **Figma** | **Webflow** | **Adobe Suite**
-
-### AI & Automation
-- **Claude API** | **Make.com** | **Zapier** | **n8n**
-
-### Tools I Love
-- VS Code | Git | Docker | MongoDB | PostgreSQL
-
----
-
-## Featured Work
-
-🎯 **Website Redesigns** — Conversion-focused, full-stack implementations  
-🤖 **AI Automation Tools** — Workflows that save teams hundreds of hours  
-📱 **Mobile Apps** — React Native, cross-platform, real users  
-✍️ **Content & Growth** — Strategic pieces, community building, personal brand scaling
-
-## Fun Facts
-
-☕ Coffee-fueled builder  
-🚀 Ship fast, break things, learn faster  
-🎮 Google Arcade Champion  
-🏅 SIH 2025 Finalist  
-💭 Big on clarity and simplicity
-
----
-
-*Building in public. Always learning. Always shipping.*
+<!-- Footer -->
+<p align="center">
+  <a href="https://twitter.com/prateekfx"><img src="https://img.shields.io/badge/-@prateekfx-00f0ff?style=flat-square&logo=twitter&logoColor=white" alt="Twitter" /></a>
+  <a href="https://instagram.com/prateekfx7"><img src="https://img.shields.io/badge/-prateekfx7-00f0ff?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://prateekfx7.github.io"><img src="https://img.shields.io/badge/-Portfolio-8b5cf6?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:prateekmaurya.work@gmail.com"><img src="https://img.shields.io/badge/-Email-9ca3af?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
