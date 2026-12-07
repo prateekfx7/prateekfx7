@@ -83,7 +83,7 @@
 
       <g style="opacity:0; animation: fadeRise 0.5s ease-out 1.48s forwards;">
         <text x="595" y="156" font-family="'Instrument Serif',serif" font-size="36" fill="#141413">
-          51 <tspan fill="#9e9c95" font-size="30">/ 365</tspan>
+          51 <tspan fill="#9e9c95" font-size="30">/ 366</tspan>
         </text>
         <text x="595" y="176" font-family="'Inter',sans-serif" font-size="11.5" fill="#6e6d68">days with a commit</text>
         <line x1="595" y1="194" x2="796" y2="194" stroke="#e4e2da" stroke-width="1"/>
